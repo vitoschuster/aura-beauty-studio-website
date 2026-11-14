@@ -1,0 +1,8 @@
+Fonts in this folder are served from the site itself (no request to Google Fonts).
+
+- Fraunces (variable, opsz 9-144, wght 300-600): Copyright The Fraunces Project Authors, SIL Open Font License 1.1
+- Instrument Sans (variable, wght 400-600): Copyright The Instrument Sans Project Authors, SIL Open Font License 1.1
+- Cinzel 600, subset to the four letters of the wordmark "AURA": Copyright The Cinzel Project Authors, SIL Open Font License 1.1
+
+Licence text: https://openfontlicense.org/open-font-license-official-text/
+Downloaded from Google Fonts on 2026-11-14.
